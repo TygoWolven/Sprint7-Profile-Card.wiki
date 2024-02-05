@@ -28,3 +28,6 @@ Welkom in de wiki voor leertaak: _"connect-your-tribe-profile-card"._
      - [Bouwen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#bouwen)
      - [Testen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#testen)
      - [Integreren](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#integreren)
+
+## Definitions of Done
+
