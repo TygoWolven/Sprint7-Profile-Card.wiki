@@ -2,6 +2,8 @@
 
 Om deze sprint te beginnen heb ik de instructies van de opdracht doorgenomen en uitgevoerd.
 
+## Ontwerpen
+
 ## Bouwen
 
 Nu ik weet wat de bedoeling is ben ik begonnen met al mijn code overzetten op de nieuwe repository, waar ik een database kan gaan gebruiken. Ik heb de HTML verdeeld in een aantal verschillende kopjes. Namelijk de foot, head en de index. 
