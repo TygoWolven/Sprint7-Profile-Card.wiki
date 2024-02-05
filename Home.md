@@ -33,8 +33,8 @@ Welkom in de wiki voor leertaak: _"connect-your-tribe-profile-card"._
 
 Deze opdracht is done als:
 
- Je hebt je visitekaartje gemaakt met Node
- Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
- Je kaartje is gepubliceerd via cyclic.sh
- Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
+- Je hebt je visitekaartje gemaakt met Node
+- Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- Je kaartje is gepubliceerd via cyclic.sh
+- Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
 
