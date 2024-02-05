@@ -17,3 +17,12 @@ Welkom in de wiki voor leertaak: _"connect-your-tribe-profile-card"._
      - [Bouwen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-2#bouwen)
      - [Testen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-2#testen)
      - [Integreren](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-2#integreren)
+
+<br>
+
+- [**Week 3**](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3)
+     - [Analyseren](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#analyseren)
+     - [Ontwerpen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#ontwerpen)
+     - [Bouwen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#bouwen)
+     - [Testen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#testen)
+     - [Integreren](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-3#integreren)
