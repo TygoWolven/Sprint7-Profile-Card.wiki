@@ -1,1 +1,1 @@
-Welkom in de wiki voor leertaak: _"connect-your tribe-profile-card"._
+Welkom in de wiki voor leertaak: _"connect-your-tribe-profile-card"._
