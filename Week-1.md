@@ -13,3 +13,5 @@ Het moment dat ik alle code had overgezet op de server, werd het tijd om te kijk
 Nu ik dit probleem heb opgelost opende ik opnieuw de pagina, alleen mijn achtergrond mistte nog. Ik had simpelweg de image die in het CSS-bestand staat over het hoofd gezien. Dit had dus ook te maken met de root-folder. Nadat ik ook deze opnieuw heb gelinked werkte alles op mijn pagina als behoren.
 
 ## Integreren
+
+Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven.
