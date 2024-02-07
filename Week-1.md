@@ -1,12 +1,14 @@
 ## Analyseren
 
-Om deze sprint te beginnen heb ik de instructies van de opdracht doorgenomen en uitgevoerd.
+Om deze sprint te beginnen heb ik de instructies van de opdracht doorgenomen en uitgevoerd. Uit deze instructies was duidelijk dat we met NodeJS aan de slag gaan, dus heb ik deze direct geinstalleerd. 
 
 ## Ontwerpen
 
+In deze eerste iteratie van de Development-Lifecycle slaan we het ontwerpen over, omdat wij ons visitekaartje in Sprint 1 al hebben ontworpen en gemaakt. Zodra wij ons visitekaartje gaan refactoren zal daar mogelijk wel een nieuw ontwerp bij komen kijken.  
+
 ## Bouwen
 
-Nu ik weet wat de bedoeling is ben ik begonnen met al mijn code overzetten op de nieuwe repository, waar ik een database kan gaan gebruiken. Ik heb de HTML verdeeld in een aantal verschillende kopjes. Namelijk de foot, head en de index. 
+Nu ik weet wat de bedoeling is ben ik begonnen met al mijn code overzetten op de nieuwe repository, waar ik een database kan gaan gebruiken. Ik heb de HTML verdeeld in een aantal verschillende kopjes. Namelijk de foot, head en de index. Dit word gedaan omdat veel delen van de HTML op elke site hetzelfde zijn, en dat voorkomt herhaling. Daarna heb ik ook al mijn CSS code overgezet op de nieuwe repository. Hierbij kwam niks speciaals kijken, simpel een copy & paste.
 
 ## Testen
 
@@ -16,4 +18,4 @@ Nu ik dit probleem heb opgelost opende ik opnieuw de pagina, alleen mijn achterg
 
 ## Integreren
 
-Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven.
+Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven als webpagina.
