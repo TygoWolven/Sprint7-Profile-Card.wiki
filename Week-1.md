@@ -18,4 +18,4 @@ Nu ik dit probleem heb opgelost opende ik opnieuw de pagina, alleen mijn achterg
 
 ## Integreren
 
-Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven als webpagina.
+Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven als webpagina. Ook heb ik deze gepubliceerd in cyclic, hierdoor heb ik nu een link waardoor je ook op mijn visitekaartje terecht komt.
