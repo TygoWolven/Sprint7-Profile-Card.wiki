@@ -50,6 +50,6 @@ nu een [live-link](https://witty-ruby-cobra.cyclic.app/) heb die terecht komt op
 
 ### Gegeven feedback aan medestudenten
 
-**Seijno:*
+**Seijno:**
 
-<img width="500" src="https://github.com/TygoWolven/connect-your-tribe-profile-card/assets/144010858/a6542125-ee60-457d-93f6-fc7ced80473a">
+<img width="600" src="https://github.com/TygoWolven/connect-your-tribe-profile-card/assets/144010858/a6542125-ee60-457d-93f6-fc7ced80473a">
