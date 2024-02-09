@@ -40,4 +40,6 @@ ook te maken met de root-folder. Nadat ik ook deze opnieuw heb gelinked werkte a
 
 ## Integreren
 
-Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik een LocalHost aan waar de code word weergegeven als webpagina. Ook heb ik deze gepubliceerd in cyclic, hierdoor heb ik nu een [link](https://witty-ruby-cobra.cyclic.app/) waardoor je ook op mijn visitekaartje terecht komt.
+Om mijn werk te bekijken moet ik in de Terminal van Visual Studio Code een 'npm start' uitvoeren. Hiermee maak ik <br> 
+een LocalHost aan waar de code word weergegeven als webpagina. Ook heb ik deze gepubliceerd in Cyclic, waardoor ik <br>
+nu een [live-link](https://witty-ruby-cobra.cyclic.app/) heb die terecht komt op mijn visitekaartje.
