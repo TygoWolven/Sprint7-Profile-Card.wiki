@@ -46,4 +46,6 @@ nu een [live-link](https://witty-ruby-cobra.cyclic.app/) heb die terecht komt op
 
 ## Code Review
 
-### Ontvangen feedback
+### Ontvangen feedback van tweedejaars
+
+### Gegeven feedback aan medestudenten
