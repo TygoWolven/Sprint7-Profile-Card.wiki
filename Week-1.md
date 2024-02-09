@@ -6,7 +6,11 @@ Om deze sprint te beginnen moet ik een aantal dingen regelen:
 - NodeJS installeren op mijn laptop.
 - De Node Package Manager installeren.
 
-Nu ik dit allemaal heb gedaan, heb ik een goed beeld van wat er komen gaat voor het begin van deze sprint.
+<br>
+
+Nu ik dit allemaal heb gedaan, heb ik een goed beeld van wat er <br>
+komen gaat voor het begin van deze sprint. Alle voorbereidingen <br>
+zijn getroffen, laat het project maar beginnen!
 
 ## Ontwerpen
 
