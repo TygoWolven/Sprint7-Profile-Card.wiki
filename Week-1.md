@@ -48,6 +48,10 @@ nu een [live-link](https://witty-ruby-cobra.cyclic.app/) heb die terecht komt op
 
 ### Ontvangen feedback van tweedejaars
 
+Issue van ** :**
+
+<img width="600" src="https://github.com/TygoWolven/connect-your-tribe-profile-card/assets/144010858/1e9ffe66-48a7-4bce-b523-bf3103fcc54f">
+
 ### Gegeven feedback aan medestudenten
 
 Issue voor **Seijno:**
