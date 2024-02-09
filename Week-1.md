@@ -49,3 +49,6 @@ nu een [live-link](https://witty-ruby-cobra.cyclic.app/) heb die terecht komt op
 ### Ontvangen feedback van tweedejaars
 
 ### Gegeven feedback aan medestudenten
+
+**Seijno:*
+<img width="500" https://github.com/TygoWolven/connect-your-tribe-profile-card/assets/144010858/a6542125-ee60-457d-93f6-fc7ced80473a">
