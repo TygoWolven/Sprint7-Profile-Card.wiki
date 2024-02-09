@@ -1,6 +1,12 @@
 ## Analyseren
 
-Om deze sprint te beginnen heb ik de instructies van de opdracht doorgenomen en uitgevoerd. Uit deze instructies was duidelijk dat we met NodeJS aan de slag gaan, dus heb ik deze direct geinstalleerd. 
+Om deze sprint te beginnen moet ik een aantal dingen regelen:
+- De instructies van de opdracht doorlezen.
+- De leertaak forken op Github.
+- NodeJS installeren op mijn laptop.
+- De Node Package Manager installeren.
+
+Nu ik dit allemaal heb gedaan, heb ik een goed beeld van wat er komen gaat voor het begin van deze sprint.
 
 ## Ontwerpen
 
