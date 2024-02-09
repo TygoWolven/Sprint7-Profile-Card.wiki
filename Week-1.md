@@ -62,4 +62,5 @@ Issue voor **Remy:**
 
 <img width="600" src="https://github.com/TygoWolven/connect-your-tribe-profile-card/assets/144010858/db99be1b-497d-49ec-a839-be82f7a4980e">
 
+Issue voor **Rukiya:**
 
