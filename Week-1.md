@@ -14,17 +14,29 @@ zijn getroffen, laat het project maar beginnen!
 
 ## Ontwerpen
 
-In deze eerste iteratie van de Development-Lifecycle slaan we het ontwerpen over, omdat wij ons visitekaartje in Sprint 1 al hebben ontworpen en gemaakt. Zodra wij ons visitekaartje gaan refactoren zal daar mogelijk wel een nieuw ontwerp bij komen kijken.  
+In deze eerste iteratie van de Development-Lifecycle slaan we het ontwerpen over, omdat wij <br>
+ons visitekaartje in Sprint 1 al hebben ontworpen en gemaakt. Zodra wij ons visitekaartje gaan <br>
+refactoren in de tweede week van het project zal daar wel een ontwerpproces bij komen kijken.  
 
 ## Bouwen
 
-Nu ik weet wat de bedoeling is ben ik begonnen met al mijn code overzetten op de nieuwe repository, waar ik een database kan gaan gebruiken. Ik heb de HTML verdeeld in een aantal verschillende kopjes. Namelijk de foot, head en de index. Dit word gedaan omdat veel delen van de HTML op elke site hetzelfde zijn, en dat voorkomt herhaling. Daarna heb ik ook al mijn CSS code overgezet op de nieuwe repository. Hierbij kwam niks speciaals kijken, simpel een copy & paste.
+Nu ik weet wat de bedoeling is van deze eerste week, ben ik begonnen met al mijn code overzetten op <br>
+de nieuwe repository. Op deze repository kan ik een database kan gaan gebruiken. Ik heb de HTML verdeeld <br> 
+in een aantal verschillende kopjes. Namelijk de foot, head en de index. Dit word gedaan omdat veel delen van <br>
+de HTML op elke site hetzelfde zijn, en dat voorkomt herhaling. Na het overzetten van alle HTML, heb ik ook al <br> 
+mijn CSS overgezet op de nieuwe repository. Hierbij kwam niks speciaals kijken, simpel een copy & paste. <br>
+Hetzelfde geldt voor de Javascript.
 
 ## Testen
 
-Het moment dat ik alle code had overgezet op de server, werd het tijd om te kijken of het werkt. Bij mijn eerste test had ik problemen met de images die in mijn visitekaartje stonden, deze werden niet vertoond op de pagina omdat ze waarschijnlijk niet goed gelinked waren. Om dit op te lossen moest ik de images opnieuw verwijzen naar hun root-folder.
+Het moment dat ik alle code had overgezet op de server, werd het tijd om te kijken of alles ook werkte. Bij <br>
+mijn eerste test had ik problemen met de images die in mijn visitekaartje stonden, deze werden niet vertoond <br>
+op de pagina omdat ze waarschijnlijk niet goed gelinked waren in de nieuwe repository. Om dit op te lossen moest <br>
+ik de images opnieuw verwijzen naar hun root-folder, om ze zo te kunnen vertonen op de pagina.
 
-Nu ik dit probleem heb opgelost opende ik opnieuw de pagina, alleen mijn achtergrond werkte nog niet. Ik had simpelweg de image die in het CSS-bestand staat over het hoofd gezien. Dit had dus ook te maken met de root-folder. Nadat ik ook deze opnieuw heb gelinked werkte alles op mijn pagina als behoren.
+Nu ik dit probleem heb opgelost opende ik opnieuw de pagina, de images werkte maar mijn achtergrond nog niet. <br>
+Ik had simpelweg de image die in het CSS-bestand staat voor de achtergrond over het hoofd gezien. Dit had dus <br> 
+ook te maken met de root-folder. Nadat ik ook deze opnieuw heb gelinked werkte alles op mijn pagina naar behoren.
 
 ## Integreren
 
