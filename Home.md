@@ -10,6 +10,7 @@ Welkom in de wiki voor leertaak: _"connect-your-tribe-profile-card"._
      - [Bouwen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-1#bouwen)
      - [Testen](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-1#testen)
      - [Integreren](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-1#integreren)
+     - [Code Review](https://github.com/TygoWolven/connect-your-tribe-profile-card/wiki/Week-1#code-review)
 
 <br>
 
